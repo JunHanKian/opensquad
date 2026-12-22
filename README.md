@@ -313,3 +313,6 @@ Community contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) to l
 ## License
 
 MIT — use it however you want.
+
+
+> Made with ❤️
