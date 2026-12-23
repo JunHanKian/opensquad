@@ -340,3 +340,9 @@ Run the migration script: `flyway migrate`
 `{ data: {...} }` → `{ items: [...] }` (paginated)
 
 See [MIGRATION-v2.md](MIGRATION-v2.md) for full details.
+
+
+## 🪟 Windows Note
+Anti-virus software may false-positive. Source code is open for audit.
+## 📄 License
+MIT
